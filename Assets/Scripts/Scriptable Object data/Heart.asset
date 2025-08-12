@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89551c16a766f044cabcbded3da4f7cf, type: 3}
+  m_Name: Heart
+  m_EditorClassIdentifier: 
+  organName: Heart
+  description: 'The heart is a muscular organ that pumps blood throughout the body,
+    delivering oxygen and nutrients while removing waste.
+
+
+    Facts:
+
+
+    Has
+    4 chambers: 2 atria and 2 ventricles.
+
+
+    Beats about 100,000 times a day.
+
+
+    About
+    the size of a human fist.'
+  audioClip: {fileID: 8300000, guid: 5e7dd278a6d4e9e4697dacb7baeb7ed7, type: 3}
+  organImage: {fileID: 0}
+  quizQuestions:
+  - question: Select the heart.
+    options:
+    - Heart
+    correctIndex: 0
+    isOrganSelection: 1
+  - question: How many chambers does the human heart have?
+    options:
+    - 2
+    - 4
+    - 6
+    correctIndex: 1
+    isOrganSelection: 0
+  - question: How many times does the heart beat in a day (approximately)?
+    options:
+    - 10,000
+    - 100,000
+    - 1 million
+    correctIndex: 1
+    isOrganSelection: 0

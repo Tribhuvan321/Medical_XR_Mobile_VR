@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89551c16a766f044cabcbded3da4f7cf, type: 3}
+  m_Name: Stomach
+  m_EditorClassIdentifier: 
+  organName: Stomach
+  description: 'The stomach is a muscular organ that breaks down food using acids
+    and enzymes to begin digestion.
+
+
+    Facts:
+
+
+    Produces hydrochloric acid
+    to kill bacteria.
+
+
+    Can stretch to hold about 1 liter of food.
+
+
+    Lined
+    with mucus to protect itself from acid.'
+  audioClip: {fileID: 8300000, guid: 7d8b3e3086a345a4cbdf728fe295a3b1, type: 3}
+  organImage: {fileID: 0}
+  quizQuestions:
+  - question: Select the stomach.
+    options:
+    - Stomach
+    correctIndex: 0
+    isOrganSelection: 1
+  - question: What acid does the stomach produce to kill bacteria?
+    options:
+    - Sulfuric acid
+    - Hydrochloric acid
+    - Acetic acid
+    correctIndex: 1
+    isOrganSelection: 0
+  - question: How much food can the stomach hold when stretched?
+    options:
+    - 0.5 liters
+    - 2 liters
+    - 1 liter
+    correctIndex: 2
+    isOrganSelection: 0

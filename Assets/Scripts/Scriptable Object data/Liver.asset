@@ -1,0 +1,53 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 89551c16a766f044cabcbded3da4f7cf, type: 3}
+  m_Name: Liver
+  m_EditorClassIdentifier: 
+  organName: Liver
+  description: 'The liver is a vital organ that processes nutrients, detoxifies harmful
+    substances, and produces bile for digestion.
+
+
+    Facts:
+
+
+    Largest internal
+    organ in the body.
+
+
+    Can regenerate lost tissue.
+
+
+    Stores vitamins, minerals,
+    and glycogen.'
+  audioClip: {fileID: 8300000, guid: 49816e88a9bbbbb4f84c8f852a098f77, type: 3}
+  organImage: {fileID: 0}
+  quizQuestions:
+  - question: Select the liver.
+    options:
+    - Liver
+    correctIndex: 0
+    isOrganSelection: 1
+  - question: What is one of the liver's primary functions?
+    options:
+    - Pumps blood through the body
+    - Produces bile for digestion
+    - Exchanges oxygen and carbon dioxide
+    correctIndex: 1
+    isOrganSelection: 0
+  - question: What makes the liver unique?
+    options:
+    - It can regenerate lost tissue
+    - It stores air
+    - It beats 100,000 times a day
+    correctIndex: 0
+    isOrganSelection: 0
